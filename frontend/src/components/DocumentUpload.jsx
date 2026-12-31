@@ -41,7 +41,7 @@ export default function DocumentUpload({ onUploadSuccess }) {
       const result = await uploadDocument(file);
 
       setSuccess(true);
-      setMessage(result.message || "PDF indexed successfully.");
+      setMessage(result.message || "PDF uploaded successfully.");
 
       if (onUploadSuccess) {
         onUploadSuccess();
