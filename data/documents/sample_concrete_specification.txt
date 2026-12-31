@@ -1,0 +1,21 @@
+DEMONSTRATION DOCUMENT — FICTIONAL CONTENT — NOT FOR SITE USE
+Project: Sobha Hartland II (fictional assessment sample)
+Document: Sample Concrete Placement and Quality Notes
+Revision: DEMO-01
+
+IMPORTANT: Every technical value in this file is invented for software demonstration. It is not an approved project specification and must never be used for construction, inspection, lifting, or safety decisions.
+
+1. Concrete temperature at placement
+For this fictional example only, the sample acceptance limit is 32 degrees Celsius at the point of placement. The site engineer is expected to verify the approved project specification before accepting a delivery. This sample statement is not a real project requirement.
+
+2. Grade C50 cube testing
+For this fictional example only, cube samples are described as being taken in accordance with the project's approved inspection and test plan. The actual sampling frequency and acceptance criteria must be taken from the approved project documents. This sample does not define a real testing frequency.
+
+3. Pour card submission
+For this fictional example only, the pour card is described as requiring review and approval before concrete placement begins. The actual submission lead time and workflow must be confirmed from the approved project procedure.
+
+4. Curing
+For this fictional example only, curing is described as commencing as soon as the concrete surface can be treated without damage. The approved method, duration, and curing compound requirements must be checked in the actual project specification.
+
+5. Tower crane lifting radius
+No lifting radius is provided in this sample document. The lifting radius must be obtained from the approved crane load chart and lift plan for the specific crane configuration. Do not infer or estimate a radius from this sample.
