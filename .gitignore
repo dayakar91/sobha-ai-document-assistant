@@ -1,0 +1,40 @@
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Python local data
+ai-service/chroma_data/
+ai-service/uploaded_documents/
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+
+# Laravel dependencies and generated files
+backend/vendor/
+backend/.env
+backend/storage/*.key
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

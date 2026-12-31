@@ -1,0 +1,1 @@
+export default function SuggestedQuestions({ questions, onSelect }) { return <div className="suggestions">{questions.map(q => <button className="suggestion" key={q} onClick={() => onSelect(q)}>{q}</button>)}</div>; }

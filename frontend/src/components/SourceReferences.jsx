@@ -1,0 +1,2 @@
+import { FileText } from 'lucide-react';
+export default function SourceReferences({ sources = [] }) { if (!sources.length) return null; return <div className="sources"><div className="source-heading">Sources</div>{sources.map((s,i)=><div className="source" key={`${s.document_name}-${s.page}-${i}`}><FileText size={16}/><div><strong>{s.document_name}</strong><small>Page {s.page ?? 'Not specified'}</small><p>{s.excerpt}</p></div></div>)}</div>; }
