@@ -48,5 +48,3 @@ Implemented document-based responses with document names, page numbers and relev
 Developed a screenshot-inspired full-stack construction document assistant using React.js, Laravel, Python FastAPI, MySQL, Ollama and ChromaDB with RAG-based GenAI integration.
 
 The application demonstrates local LLM integration, PDF processing, semantic search and context-aware question answering without requiring paid OpenAI or Azure OpenAI API access.
-
-**Note:** The implementation uses fictional sample construction content for demonstration. Actual approved project documents must be indexed and validated before operational deployment.
